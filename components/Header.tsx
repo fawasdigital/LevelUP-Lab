@@ -1,7 +1,5 @@
 import Link from "next/link";
-import { siteConfig } from "@/lib/config";
-import { navLinks } from "@/lib/content";
-import { InstagramIcon } from "@/components/Icons";
+import { HeaderMenu } from "@/components/HeaderMenu";
 import { LogoMark } from "@/components/Logo";
 
 export function Header() {
@@ -16,28 +14,7 @@ export function Header() {
         </Link>
 
         <div className="ms-auto flex items-center">
-          <nav className="flex items-center" aria-label="On this page">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                className="inline-flex h-10 items-center rounded-full px-1.5 text-sm font-medium whitespace-nowrap text-navy hover:bg-mist sm:px-3"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
-
-          <a
-            href={siteConfig.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Follow LevelUP Lab on Instagram"
-            className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm font-semibold text-navy hover:bg-mist sm:px-3"
-          >
-            <InstagramIcon className="h-5 w-5" />
-            <span className="hidden sm:inline">Follow</span>
-          </a>
+          <HeaderMenu />
         </div>
       </header>
     </div>

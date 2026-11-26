@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { ActionButtons } from "@/components/ContactLinks";
 import { audiences } from "@/lib/content";
 
 const audienceMarks = [
@@ -70,16 +69,13 @@ export function WhoWeHelp() {
             );
           })}
         </ul>
-        <div className="mt-10 rounded-[2rem] bg-white p-6 shadow-[0_18px_40px_-32px_rgba(29,29,31,0.4)] ring-1 ring-black/5 sm:flex sm:items-center sm:justify-between sm:gap-8 sm:p-8">
-          <div>
-            <p className="font-display text-2xl font-semibold tracking-tight text-navy">
-              Not sure which repair it is?
-            </p>
-            <p className="mt-2 max-w-xl text-muted">
-              Send the model and what the machine is doing. Diagnosis is free.
-            </p>
-          </div>
-          <ActionButtons className="mt-5 sm:mt-0 sm:shrink-0" />
+        <div className="mt-10 rounded-[2rem] bg-white p-6 shadow-[0_18px_40px_-32px_rgba(29,29,31,0.4)] ring-1 ring-black/5 sm:p-8">
+          <p className="font-display text-2xl font-semibold tracking-tight text-navy">
+            Not sure which repair it is?
+          </p>
+          <p className="mt-2 max-w-xl text-muted">
+            Send the model and what the machine is doing. Diagnosis is free.
+          </p>
         </div>
       </div>
     </section>
